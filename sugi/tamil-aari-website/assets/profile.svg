@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <path id="petal" d="M120 112 C94 95 98 70 120 52 C142 70 146 95 120 112Z"/>
+    <path id="thread" d="M120 110 Q110 82 120 57 M120 110 Q130 82 120 57 M120 110 V57"/>
+  </defs>
+  <g fill="none" stroke="#e7c48a">
+    <circle cx="120" cy="120" r="113" stroke-width="2"/>
+    <circle cx="120" cy="120" r="105" stroke-width="1" stroke-dasharray="2 4"/>
+    <g stroke-width="1.8">
+      <use href="#petal"/><use href="#petal" transform="rotate(45 120 120)"/>
+      <use href="#petal" transform="rotate(90 120 120)"/><use href="#petal" transform="rotate(135 120 120)"/>
+      <use href="#petal" transform="rotate(180 120 120)"/><use href="#petal" transform="rotate(225 120 120)"/>
+      <use href="#petal" transform="rotate(270 120 120)"/><use href="#petal" transform="rotate(315 120 120)"/>
+    </g>
+    <g stroke-width=".9">
+      <use href="#thread"/><use href="#thread" transform="rotate(45 120 120)"/>
+      <use href="#thread" transform="rotate(90 120 120)"/><use href="#thread" transform="rotate(135 120 120)"/>
+      <use href="#thread" transform="rotate(180 120 120)"/><use href="#thread" transform="rotate(225 120 120)"/>
+      <use href="#thread" transform="rotate(270 120 120)"/><use href="#thread" transform="rotate(315 120 120)"/>
+    </g>
+    <circle cx="120" cy="120" r="10" stroke-width="3"/>
+  </g>
+</svg>
